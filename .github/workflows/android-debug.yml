@@ -14,6 +14,8 @@ jobs:
         with:
           node-version: 22
       - run: npm install
+      - name: Verify OmniHub has no advertising integrations
+        run: npm run check:no-ads
       - run: npm run build
       - name: Add Android platform
         run: npx cap add android
