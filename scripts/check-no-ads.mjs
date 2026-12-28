@@ -6,12 +6,12 @@ const pkg = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
 const deps = { ...pkg.dependencies, ...pkg.devDependencies, ...pkg.optionalDependencies };
 const adDependency = /admob|google-mobile-ads|facebook-audience-network|applovin|unity-ads|ironsource|startapp|vungle|chartboost|adcolony|inmobi|mopub|pangle/i;
 const blockedSource = [
-  /googleads\\.g\\.doubleclick\\.net/i,
-  /googlesyndication\\.com/i,
-  /facebook\\.com\\/audiencenetwork/i,
-  /applovin\\.com/i,
-  /unityads\\.unity3d\\.com/i,
-  /ironsrc\\.com/i,
+  /googleads\.g\.doubleclick\.net/i,
+  /googlesyndication\.com/i,
+  /facebook\.com\/audiencenetwork/i,
+  /applovin\.com/i,
+  /unityads\.unity3d\.com/i,
+  /ironsrc\.com/i,
   /\b(admob|adview|adunit|adsbygoogle|googletagservices)\b/i
 ];
 const failures = [];
